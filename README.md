@@ -1,1 +1,1 @@
-# subject_a1-1-algo-2026
+# This repository was made for EDEN School work, it has nothing to do with any of my work outside of school stuff.
